@@ -1,0 +1,52 @@
+name: learn_app_1
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+  flutter_rating_bar: ^4.0.1
+  intl_phone_field: ^3.2.0
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+  cupertino_icons: ^1.0.8
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  firebase_core: ^3.1.1
+  firebase_auth: ^5.1.1
+  cloud_firestore: ^5.0.2
+  flutter_rating_bar: ^4.0.1
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.0
+  flutter_lints: ^6.0.0
+
+
+  flutter_launcher_icons: "^0.13.1"
+
+
+flutter:
+  uses-material-design: true
+
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#2196F3"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"

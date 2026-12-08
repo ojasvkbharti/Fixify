@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640112435512",
+    "project_id": "fixify-96012",
+    "storage_bucket": "fixify-96012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640112435512:android:f77ffe61fdf613d6a3e1cd",
+        "android_client_info": {
+          "package_name": "com.example.learn_app_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCp0EQJcA3KR1S02RNTBqEkzZBUVMuZuo4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
